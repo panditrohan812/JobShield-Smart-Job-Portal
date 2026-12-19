@@ -1,5 +1,7 @@
-const JOBS_BASE_URL = '/api/jobs';
-const APPLICATIONS_BASE_URL = '/api/applications';
+import { buildApiUrl } from './apiConfig';
+
+const JOBS_BASE_URL = buildApiUrl('/api/jobs');
+const APPLICATIONS_BASE_URL = buildApiUrl('/api/applications');
 
 async function requestAdminJson(url, options = {}) {
   const { method = 'GET', body, signal } = options;

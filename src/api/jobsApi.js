@@ -1,6 +1,7 @@
 import { normalizeJob, normalizeJobsList } from "../utils/normalizeJob.js";
+import { buildApiUrl } from "./apiConfig.js";
 
-const API_BASE_URL = "/api/jobs";
+const API_BASE_URL = buildApiUrl("/api/jobs");
 
 /**
  * Shared JSON fetch helper for the JobShield backend Jobs API.

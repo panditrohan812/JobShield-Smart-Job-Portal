@@ -6,6 +6,8 @@
  * - Jobseeker Smart Job Matches (Skill + Classical NLP TF-IDF): GET /api/job-matches
  */
 
+import { buildApiUrl } from './apiConfig';
+
 async function requestIntelligenceJson(url, { signal } = {}) {
   let response;
   try {
@@ -46,23 +48,32 @@ async function requestIntelligenceJson(url, { signal } = {}) {
 }
 
 export async function checkJobFraudApi(jobId, { signal } = {}) {
-  return requestIntelligenceJson(`/api/fraud/check/${encodeURIComponent(jobId)}`, {
-    signal,
-  });
+  return requestIntelligenceJson(
+    buildApiUrl(`/api/fraud/check/${encodeURIComponent(jobId)}`),
+    {
+      signal,
+    }
+  );
 }
 
 export async function analyzeSkillGapApi(jobId, { signal } = {}) {
-  return requestIntelligenceJson(`/api/skill-gap/${encodeURIComponent(jobId)}`, {
-    signal,
-  });
+  return requestIntelligenceJson(
+    buildApiUrl(`/api/skill-gap/${encodeURIComponent(jobId)}`),
+    {
+      signal,
+    }
+  );
 }
 
 export async function checkJobConsistencyApi(jobId, { signal } = {}) {
-  return requestIntelligenceJson(`/api/consistency/${encodeURIComponent(jobId)}`, {
-    signal,
-  });
+  return requestIntelligenceJson(
+    buildApiUrl(`/api/consistency/${encodeURIComponent(jobId)}`),
+    {
+      signal,
+    }
+  );
 }
 
 export async function fetchSmartJobMatchesApi({ signal } = {}) {
-  return requestIntelligenceJson('/api/job-matches', { signal });
+  return requestIntelligenceJson(buildApiUrl('/api/job-matches'), { signal });
 }

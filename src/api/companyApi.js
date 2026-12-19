@@ -1,4 +1,6 @@
-const COMPANIES_BASE_URL = '/api/companies';
+import { buildApiUrl } from './apiConfig';
+
+const COMPANIES_BASE_URL = buildApiUrl('/api/companies');
 
 async function requestCompanyJson(url, options = {}) {
   const { method = 'GET', body, signal } = options;

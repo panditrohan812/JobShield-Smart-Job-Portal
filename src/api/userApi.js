@@ -1,4 +1,6 @@
-const USERS_BASE_URL = '/api/users';
+import { buildApiUrl } from './apiConfig';
+
+const USERS_BASE_URL = buildApiUrl('/api/users');
 
 /**
  * Shared JSON request helper for cookie-based JobShield user profile endpoints.

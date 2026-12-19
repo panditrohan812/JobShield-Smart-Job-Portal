@@ -1,5 +1,7 @@
-const AUTH_BASE_URL = '/api/auth';
-const USERS_BASE_URL = '/api/users';
+import { buildApiUrl } from './apiConfig';
+
+const AUTH_BASE_URL = buildApiUrl('/api/auth');
+const USERS_BASE_URL = buildApiUrl('/api/users');
 
 /**
  * Shared JSON request helper for cookie-based JobShield authentication endpoints.

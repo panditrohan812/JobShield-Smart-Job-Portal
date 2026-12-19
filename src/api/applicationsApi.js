@@ -1,4 +1,6 @@
-const APPLICATIONS_BASE_URL = '/api/applications';
+import { buildApiUrl } from './apiConfig';
+
+const APPLICATIONS_BASE_URL = buildApiUrl('/api/applications');
 
 /**
  * Shared JSON request helper for cookie-based JobShield applications API.
