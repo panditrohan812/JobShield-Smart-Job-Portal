@@ -14,11 +14,18 @@ const jobMatchRoutes = require("./routes/jobMatchRoutes");
 const consistencyRoutes = require("./routes/consistencyRoutes");
 
 const app = express();
+app.set("trust proxy", 1);
+
+const allowedOrigin = (
+  process.env.CLIENT_URL || "http://localhost:5173"
+)
+  .trim()
+  .replace(/\/+$/, "");
 
 // Middleware
 app.use(
   cors({
-    origin: process.env.CLIENT_URL || "http://localhost:5173",
+    origin: allowedOrigin,
     credentials: true,
   }),
 );
