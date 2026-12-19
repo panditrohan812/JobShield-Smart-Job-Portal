@@ -360,3 +360,9 @@ npm run preview
 - Automated unit, API integration (`Supertest`), and UI end-to-end (`Vitest` / `Playwright`) test suites.
 - Rate limiting (`express-rate-limit`) on authentication routes and backend email notifications for application updates and job alerts.
 - Reading initial admin/employer seed credentials from environment variables or interactive CLI prompts instead of hardcoded development literals in `backend/scripts/`.
+
+## 17. ## 🚀 Live Deployment
+
+- **Frontend:** https://jobshield-frontend-deploy.vercel.app/
+- **Backend API:** https://jobshield-smart-job-portal.onrender.com/
+- **Jobs API:** https://jobshield-smart-job-portal.onrender.com/api/jobs
